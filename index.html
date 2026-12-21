@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F6F1E7">
+  <title>Route Management System — Product Design Case Study</title>
+  <meta name="description" content="From spreadsheets and phone calls to one connected delivery workflow.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script src="assets/case-study.js" defer></script>
+</head>
+<body>
+  <header class="site-bar">
+    <a class="site-name" href="#top">Nikhil Maurya</a>
+    <nav class="site-links" aria-label="Main navigation">
+      <a href="#top">Home</a><span aria-hidden="true">·</span>
+      <a href="#product">Project</a><span aria-hidden="true">·</span>
+      <a href="#reflection">About</a>
+    </nav>
+    <div class="social-links" aria-label="Social links">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM22 14.2c0-4.1-2.2-6-5.1-6-2.4 0-3.4 1.3-4 2.2V8.4H9.8V22h3.1v-6.7c0-1.8.3-3.5 2.6-3.5s2.4 2 2.4 3.6V22H22v-7.8Z"/></svg>
+      </a>
+      <a href="https://www.behance.net/" target="_blank" rel="noreferrer" aria-label="Behance">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 11.3c1.4-.7 2.1-1.8 2.1-3.3 0-3-2.2-4-4.9-4H0v16h6.8c3 0 5.8-1.4 5.8-4.8 0-2.1-1-3.5-3.2-3.9ZM3.5 6.8h2.8c1.1 0 2.1.3 2.1 1.7 0 1.2-.8 1.8-1.9 1.8H3.5V6.8Zm3.1 10.3H3.5v-4h3c1.5 0 2.6.6 2.6 2.1 0 1.4-1.1 1.9-2.5 1.9ZM15 4h6v1.8h-6V4Zm3.4 3.4c-4 0-6.1 2.8-6.1 6.5 0 3.8 2.2 6.4 6.2 6.4 2.8 0 4.7-1.3 5.3-4h-3c-.2.9-1.1 1.4-2.2 1.4-1.9 0-2.9-1-3-3h8.4c.3-4.1-1.9-7.3-5.6-7.3Zm-2.8 5.2c.1-1.4 1.1-2.5 2.7-2.5 1.5 0 2.3.8 2.5 2.5h-5.2Z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-band" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-meta"><span>INTERNAL TOOL</span><span>PRODUCT DESIGN · CASE STUDY</span><span>2026</span></div>
+        <h1 id="hero-title">Route Management System</h1>
+        <p class="hero-subtitle">From spreadsheets and phone calls to one connected delivery workflow.</p>
+        <figure class="hero-visual image-frame">
+          <div class="image-pending" data-image-slot="images/hero-dashboard.png" role="img" aria-label="Route Management System dashboard"><span>Screen image pending</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="section-nav" aria-label="Case study sections">
+      <div class="section-nav-inner">
+        <a href="#overview" data-nav="overview">Overview</a>
+        <a href="#product" data-nav="product">The Product</a>
+        <a href="#problem" data-nav="problem">Problem</a>
+        <a href="#discovery" data-nav="discovery">Discovery</a>
+        <a href="#decisions" data-nav="decisions">Decisions</a>
+        <a href="#impact" data-nav="impact">Impact</a>
+        <a href="#reflection" data-nav="reflection">Reflection</a>
+      </div>
+    </nav>
+
+    <section class="info-block wrap" aria-label="Project information">
+      <p class="info-intro"><strong>Route Management System</strong> <mark>replaces Excel sheets and phone calls</mark> with one connected workflow for <mark>creating, planning, assigning and tracking deliveries</mark>.</p>
+      <div class="info-columns">
+        <div><span class="info-label">ROLE &amp; TEAM</span><p>Product Designer (research, flows, UI) · Me, Senior Product Designer, Product Manager, Engineering</p></div>
+        <div><span class="info-label">TIMELINE &amp; STATUS</span><p>2 weeks · Shipped, used daily by the warehouse team</p></div>
+        <div><span class="info-label">WHAT I DID</span><p>Research · UX design · UI design</p></div>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="overview">
+      <header class="section-header reveal">
+        <span class="section-label">01 · OVERVIEW</span>
+        <h2>The short version</h2>
+      </header>
+      <div class="section-body reading reveal">
+        <p class="lead-in">Route Management System is an internal tool that helps Deliverit's warehouse team <mark>plan, assign and track B2B deliveries</mark> in one place, <mark>replacing Excel sheets and phone calls</mark>.</p>
+        <p>Deliverit is a B2B platform that delivers daily essentials to restaurants, cafés, hotels and stores. Its warehouse team used to <mark>plan routes in Excel</mark> and coordinate by phone. I designed the workflow that replaced it, from creating routes to <mark>tracking every delivery</mark>.</p>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="product">
+      <header class="section-header reveal">
+        <span class="section-label">02 · THE PRODUCT</span>
+        <h2>Four stages, one journey</h2>
+      </header>
+      <div class="product-blocks">
+        <article class="product-block reveal">
+          <span class="section-label">CREATE ROUTE</span>
+          <h3>Choose the work, with the constraints in view.</h3>
+          <p class="reading">This is where planning starts. <mark>Orders, vehicles and a map</mark> sit on one screen, so a route manager can see which orders are Quick or Standard and which vehicles are tagged Heavy, Non-heavy or NEP <mark>before creating anything</mark>. They can select a few orders and one vehicle, or select everything and let the system build multiple routes.</p>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/01-create-route.png" role="img" aria-label="Create Route screen"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="product-block reveal">
+          <span class="section-label">PLAN ROUTES</span>
+          <h3>Review what the system built, then fix it.</h3>
+          <p class="reading">Routes created in one session are <mark>grouped into a Job</mark>. Managers open each route to check its orders, reorder stops, and deal with <mark>Ignored Orders</mark>, which are orders that didn't fit the chosen vehicle and can be dragged back in. When the plan looks right, they publish the Job.</p>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/02-plan-routes.png" role="img" aria-label="Plan Routes screen"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="product-block reveal">
+          <span class="section-label">ASSIGN</span>
+          <h3>Give every route a driver and vehicle.</h3>
+          <p class="reading">Once a Job is published, each route <mark>appears here as its own item</mark>. The manager picks a delivery partner and a vehicle, with <mark>availability and vehicle details</mark> like type, capacity and return time shown right there.</p>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/03-assign.png" role="img" aria-label="Assign screen"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="product-block reveal">
+          <span class="section-label">TRACK</span>
+          <h3>Follow every route and order live.</h3>
+          <p class="reading">After dispatch, managers see the partner's <mark>live location</mark>, whether they're online, their phone battery, route progress and the status of each order. They <mark>no longer have to call to ask where someone is</mark>.</p>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/04-track.png" role="img" aria-label="Track screen"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="product-block reveal">
+          <span class="section-label">DASHBOARD</span>
+          <h3>See the whole day at a glance.</h3>
+          <p class="reading">The home screen shows <mark>today's orders (Quick and Standard)</mark>, active routes and how many need attention. Delayed routes look different from routes running normally, so <mark>the problem route is easy to spot</mark>.</p>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/05-dashboard.png" role="img" aria-label="Dashboard screen"><span>Screen image pending</span></div></figure>
+        </article>
+      </div>
+      <p class="bridge-line">So how did it end up like this? Here's the thinking behind it.</p>
+    </section>
+
+    <section class="case-section wrap" id="problem">
+      <header class="section-header reveal">
+        <span class="section-label">03 · THE PROBLEM</span>
+        <h2>Excel recorded delays but couldn't prevent them</h2>
+      </header>
+      <div class="section-body">
+        <p class="reading reveal">The team <mark>planned routes in Excel</mark> and coordinated by phone. The sheet logged each delivery's ETA, dispatch time, fill rate and temperature, but <mark>only after the fact</mark>.</p>
+        <figure class="image-frame problem-image reveal">
+          <div class="image-pending" data-image-slot="images/06-excel-log.png" role="img" aria-label="Anonymized Excel delivery log"><span>Screen image pending</span></div>
+          <figcaption>The team's Excel delivery log (client names anonymized).</figcaption>
+        </figure>
+        <h3 class="subheading reveal">What the sheet showed:</h3>
+        <div class="note-grid">
+          <article class="note-card reveal"><p><strong>No plan.</strong> Nothing recorded which vehicle took which orders, or in what stop sequence.</p></article>
+          <article class="note-card reveal"><p><strong>Late deliveries were routine,</strong> and the remarks explained why: busy dock, vehicle unavailable, multiple routes.</p></article>
+          <article class="note-card reveal"><p><strong>It couldn't measure itself.</strong> The summary formulas showed #DIV/0! and the layout changed from tab to tab.</p></article>
+          <article class="note-card reveal"><p><strong>It was a cold-chain business.</strong> Temperature was logged on every delivery, so putting the wrong order on the wrong vehicle had real cost.</p></article>
+        </div>
+        <p class="question-intro reveal">Five questions kept coming up</p>
+        <ol class="question-chips">
+          <li class="reveal"><span>01</span>Where is the driver right now?</li>
+          <li class="reveal"><span>02</span>Which route is delayed?</li>
+          <li class="reveal"><span>03</span>Which vehicle can carry this order?</li>
+          <li class="reveal"><span>04</span>When will it be back?</li>
+          <li class="reveal"><span>05</span>What can we send next?</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="goals">
+      <header class="section-header reveal">
+        <span class="section-label">04 · GOALS AND CONSTRAINTS</span>
+        <h2>What it had to do, and what limited it</h2>
+      </header>
+      <div class="goal-grid">
+        <div class="goal-column reveal"><span class="info-label">Goal</span><p>One connected system for planning, assigning and tracking deliveries, with less manual effort.</p></div>
+        <div class="constraints reveal">
+          <span class="info-label">Constraints</span>
+          <ul>
+            <li><strong>Two order types.</strong> Quick orders have a 4-hour window, Standard orders 24 hours.</li>
+            <li><strong>Vehicle rules.</strong> Vehicles are tagged Quick, Standard, Heavy, Non-heavy or NEP (No Entry Permit). A route is only valid if orders and vehicle are compatible.</li>
+            <li><strong>Planning and dispatch are different people,</strong> often at different times.</li>
+            <li><strong>Two weeks,</strong> so the scope had to stay sharp.</li>
+          </ul>
+        </div>
+      </div>
+      <aside class="quiet-callout reveal"><p><strong>How I'd know it worked:</strong> managers <mark>stop phoning partners to ask where they are</mark>, <mark>routes are built faster</mark>, and delays get spotted earlier.</p></aside>
+    </section>
+
+    <section class="case-section wrap" id="users">
+      <header class="section-header reveal">
+        <span class="section-label">05 · USERS</span>
+        <h2>Four roles, one journey</h2>
+      </header>
+      <p class="reading section-lead reveal">I designed around responsibilities, not made-up personas:</p>
+      <div class="user-grid">
+        <article class="user-card reveal"><span class="card-number">01</span><h3>Warehouse Manager</h3><p>monitors orders, routes and delays.</p></article>
+        <article class="user-card reveal"><span class="card-number">02</span><h3>Route Manager</h3><p>plans routes and publishes jobs.</p></article>
+        <article class="user-card reveal"><span class="card-number">03</span><h3>Fleet Manager</h3><p>owns vehicles and availability.</p></article>
+        <article class="user-card reveal"><span class="card-number">04</span><h3>Operations Head</h3><p>wants the overall picture and where attention is needed.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="discovery">
+      <header class="section-header reveal">
+        <span class="section-label">06 · DISCOVERY</span>
+        <h2>Understand the work before touching a screen</h2>
+      </header>
+      <p class="reading reveal">I <mark>interviewed warehouse and route managers</mark>, walked through their day (orders in, slots reviewed, routes planned, vehicles checked, deliveries tracked), and <mark>audited the Excel sheets they lived in</mark>, alongside requirements from the PM.</p>
+      <div class="source-row">
+        <div class="source-item reveal"><span>01</span><p>Interviews</p></div>
+        <div class="source-item reveal"><span>02</span><p>Day walkthrough</p></div>
+        <div class="source-item reveal"><span>03</span><p>Excel audit</p></div>
+      </div>
+      <h3 class="subheading reveal">What I learned:</h3>
+      <ol class="learning-list">
+        <li class="reveal"><span>01</span><p><strong>They wanted help, not a black box.</strong> The system should do the matching, but managers keep the final say.</p></li>
+        <li class="reveal"><span>02</span><p><strong>Visibility was the real gap.</strong> Routes got built eventually. What hurt was everything after dispatch.</p></li>
+        <li class="reveal"><span>03</span><p><strong>Small details drive decisions.</strong> Whether a driver is online or has battery left decides whether you call them.</p></li>
+        <li class="reveal"><span>04</span><p><strong>Vehicle rules are limits, not preferences.</strong> Heavy, NEP and Quick/Standard tags can't be broken.</p></li>
+      </ol>
+      <div class="reframe-band reveal">
+        <p>The request began as "build route creation." It became:</p>
+        <h3>How might we help warehouse teams <mark>plan, assign and monitor the whole delivery journey</mark>, while <mark>keeping them in control</mark>?</h3>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="decisions">
+      <header class="section-header reveal">
+        <span class="section-label">07 · DESIGN DECISIONS</span>
+        <h2>How it came together</h2>
+      </header>
+      <div class="decision-list">
+        <article class="decision-row reveal">
+          <div class="decision-copy"><span class="card-number">01</span><h3>Orders, vehicles and a map on one screen</h3><p class="decision-context">(Create Route)</p><p><strong>Problem:</strong> picking a route is a joint decision, but Excel kept orders and vehicles in separate places.</p><p><strong>Decision:</strong> show both together, with Quick/Standard labels and vehicle tags (Heavy, Non-heavy, NEP) visible before any route exists.</p><p><strong>Why:</strong> prevent bad matches before they happen, not after. Users can pick a few orders and one vehicle, or select everything and let the system create multiple compatible routes.</p></div>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/d1-create.png" role="img" aria-label="Orders, vehicles and map on one screen"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="decision-row decision-text reveal">
+          <div class="decision-copy"><span class="card-number">02</span><h3>Keep control with the user, automate only the matching</h3><p class="decision-context">(Create Route)</p><p>Considered and rejected: <mark>fully automatic route creation</mark>. It's fast on paper, but managers lose control over what travels together, and <mark>a plan you can't steer isn't trusted</mark>.</p></div>
+        </article>
+        <article class="decision-row reveal">
+          <div class="decision-copy"><span class="card-number">03</span><h3>Make exceptions visible and recoverable</h3><p class="decision-context">(Plan Routes)</p><p><strong>Problem:</strong> an order may not fit the selected vehicle (capacity, compatibility).</p><p><strong>Decision:</strong> it goes into a visible Ignored Orders list instead of disappearing, and can be dragged back into the selected set.</p><p><strong>Why:</strong> a plan that hides its exceptions is worse than no plan. This was the hardest screen.</p></div>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/d3-ignored-orders.png" role="img" aria-label="Ignored Orders visible and recoverable"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="decision-row decision-text reveal">
+          <div class="decision-copy"><span class="card-number">04</span><h3>A Job holds many routes, and stops can be reordered</h3><p class="decision-context">(Plan Routes)</p><p>One planning session produces many routes, so <mark>reviewing and publishing them together saves time</mark>. Managers can <mark>reorder stops before publishing</mark>.</p></div>
+        </article>
+        <article class="decision-row reveal">
+          <div class="decision-copy"><span class="card-number">05</span><h3>Assignment is a separate step from planning</h3><p class="decision-context">(Assign)</p><p>Rejected: creation and assignment on one screen, which overloaded it. Why: the people and timing differ. Availability and vehicle details (type, capacity, return time) sit right in the assignment view, so there are no side lookups.</p></div>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/d5-assign.png" role="img" aria-label="Assignment as a separate step"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="decision-row reveal">
+          <div class="decision-copy"><span class="card-number">06</span><h3>Track without calling the delivery partner</h3><p class="decision-context">(Track)</p><p>Live location, online status, phone battery, route progress and per-order status in one view.</p></div>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/d6-track.png" role="img" aria-label="Tracking view"><span>Screen image pending</span></div></figure>
+        </article>
+        <article class="decision-row reveal">
+          <div class="decision-copy"><span class="card-number">07</span><h3>Make delays visually loud</h3><p class="decision-context">(Dashboard)</p><p>With many active routes, the problem route has to be found in seconds, so delayed routes look different from routes running normally.</p></div>
+          <figure class="image-frame"><div class="image-pending" data-image-slot="images/d7-delays.png" role="img" aria-label="Delayed routes visually distinct on dashboard"><span>Screen image pending</span></div></figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="edge-cases">
+      <header class="section-header reveal">
+        <span class="section-label">08 · EDGE CASES</span>
+        <h2>What I designed for</h2>
+      </header>
+      <div class="edge-grid">
+        <article class="edge-card reveal"><p>An order too heavy for the selected vehicle</p><span aria-hidden="true">→</span><p>goes to Ignored Orders, recoverable.</p></article>
+        <article class="edge-card reveal"><p>A vehicle currently on a route</p><span aria-hidden="true">→</span><p>shown as On route, with return time.</p></article>
+        <article class="edge-card reveal"><p>Select-everything bulk planning</p><span aria-hidden="true">→</span><p>multiple compatible routes instead of one oversized one.</p></article>
+        <article class="edge-card reveal"><p>NEP-restricted orders</p><span aria-hidden="true">→</span><p>only NEP-tagged vehicles considered.</p></article>
+        <article class="edge-card reveal"><p>A late route</p><span aria-hidden="true">→</span><p>highlighted on the dashboard and in Tracking.</p></article>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="collaboration">
+      <header class="section-header reveal">
+        <span class="section-label">09 · COLLABORATION AND HANDOFF</span>
+        <h2>Collaboration and handoff</h2>
+      </header>
+      <div class="section-body reading">
+        <div class="role-tags reveal"><span>Senior Designer</span><span>PM</span><span>Engineering</span></div>
+        <p class="reveal">I paired with my Senior Product Designer for reviews, aligned scope and rules with the PM, and worked with engineers on route logic and Ignored Orders behavior.</p>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="impact">
+      <header class="section-header reveal">
+        <span class="section-label">10 · IMPACT</span>
+        <h2>Impact</h2>
+      </header>
+      <div class="section-body reading">
+        <p class="reveal">The tool <mark>shipped</mark>, and the warehouse team <mark>uses it daily</mark> in place of the Excel process. I don't have a controlled before-and-after measurement, so I won't invent percentages.</p>
+      </div>
+    </section>
+
+    <section class="case-section wrap" id="reflection">
+      <header class="section-header reveal">
+        <span class="section-label">11 · REFLECTION</span>
+        <h2>Reflection</h2>
+      </header>
+      <div class="reflection-grid">
+        <article class="reveal"><span class="info-label">What I'd improve</span><p><mark>test the Plan Routes screen</mark> with more route managers <mark>during peak dispatch hours</mark>, with real edge-case data.</p></article>
+        <article class="reveal"><span class="info-label">What's next</span><p><mark>area-based cluster routing</mark>, where order types like Standard-only, Quick-only or NEP map to zones and routes follow them automatically. That adds a rules layer and <mark>deserves its own design phase</mark>.</p></article>
+        <article class="reveal"><span class="info-label">What I'm taking forward</span><p><mark>understand how the work really happens</mark> before designing how the product should work. The best decisions here, like Ignored Orders and the online/battery status, came from <mark>watching the work, not reading requirements</mark>.</p></article>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-inner">
+        <p class="footer-kicker">Have a challenge?</p>
+        <h2>Let's solve it together!</h2>
+        <div class="footer-actions">
+          <button class="contact-pill email-pill" type="button" data-copy-email="nikhilmaurya124@gmail.com">
+            <span>nikhilmaurya124@gmail.com</span>
+            <span class="copy-state" aria-live="polite">
+              <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+            </span>
+          </button>
+          <a class="contact-pill linkedin-pill" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.4H2.1V22h3.1V8.4ZM3.65 2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM22 14.2c0-4.1-2.2-6-5.1-6-2.4 0-3.4 1.3-4 2.2V8.4H9.8V22h3.1v-6.7c0-1.8.3-3.5 2.6-3.5s2.4 2 2.4 3.6V22H22v-7.8Z"/></svg>
+            <span>Connect with me on LinkedIn</span>
+          </a>
+        </div>
+        <p class="copyright">© 2026 Nikhil Maurya. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <a class="back-to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 14 7-7 7 7M12 7v13"/></svg>
+    <span>Back to top</span>
+  </a>
+</body>
+</html>
