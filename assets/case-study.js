@@ -15,12 +15,12 @@
   }
 
   /* Animate only the Overview diagram's dashed connectors while it is visible. */
-  const flowGrid = document.querySelector(".flow-grid");
-  if (flowGrid && !reduceMotion && "IntersectionObserver" in window) {
+  const flow = document.querySelector(".flow");
+  if (flow && !reduceMotion && "IntersectionObserver" in window) {
     const flowObserver = new IntersectionObserver(([entry]) => {
-      flowGrid.classList.toggle("is-animating", entry.isIntersecting);
+      flow.classList.toggle("is-animating", entry.isIntersecting);
     }, { threshold: 0.15 });
-    flowObserver.observe(flowGrid);
+    flowObserver.observe(flow);
   }
 
   /* Top bar: highlight the section being read. The bar itself never moves. */
