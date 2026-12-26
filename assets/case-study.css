@@ -235,36 +235,65 @@ mark {
 .subheading { margin: 56px 0 20px; font-size: 24px; line-height: 1.3; letter-spacing: -.01em; }
 .muted-note { margin: 20px 0 0; color: var(--muted); font-size: 15px; }
 
-/* Flow strip in Overview */
-.flow-strip {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 40px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.flow-strip li:not(.flow-arrow) {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 18px 10px 10px;
+/* Overview flow diagram */
+.flow-diagram {
+  margin-top: 48px;
+  padding: 32px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 20px;
   background: var(--white);
-  font-weight: 600;
-  font-size: 15px;
+  box-shadow: 0 1px 2px rgb(16 40 31 / 5%);
 }
-.flow-strip li span {
-  width: 26px; height: 26px;
+.flow-diagram h3 { font-size: 24px; line-height: 1.25; }
+.flow-subtitle { margin: 4px 0 24px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.flow-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, .85fr);
+  column-gap: 48px;
+  align-items: stretch;
+}
+.flow-step, .flow-end {
+  position: relative;
+  min-width: 0;
+  min-height: 154px;
+  padding: 20px;
+  border: 1.5px solid var(--accent);
+  border-radius: 14px;
+  background: #EAF3EC;
+  color: var(--ink);
+  text-decoration: none;
+}
+.flow-step { display: flex; flex-direction: column; align-items: flex-start; }
+.flow-number {
+  width: 36px; height: 36px; flex: 0 0 36px;
   display: grid; place-items: center;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #fff;
-  font-size: 13px;
+  border-radius: 50%; background: var(--accent); color: #fff;
+  font-size: 15px; font-weight: 600; line-height: 1;
 }
-.flow-arrow { color: var(--accent); font-size: 18px; }
+.flow-copy { display: grid; gap: 3px; margin-top: 14px; }
+.flow-copy strong, .flow-end strong { color: var(--ink); font-size: 18px; font-weight: 600; line-height: 1.3; }
+.flow-copy > span, .flow-end > span { color: var(--muted); font-size: 15px; line-height: 1.45; }
+.flow-step:focus-visible { outline: 3px solid #1F4D3A; outline-offset: 3px; }
+.flow-connector {
+  position: relative;
+  align-self: center;
+  height: 2px;
+  margin-inline: -48px;
+  background: repeating-linear-gradient(90deg, #1F4D3A 0 6px, transparent 6px 12px);
+  background-size: 12px 2px;
+  animation: flow-run .8s linear infinite;
+}
+.flow-connector::after {
+  content: ""; position: absolute; right: -1px; top: 50%; transform: translateY(-50%);
+  border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 8px solid #1F4D3A;
+}
+.flow-connector:nth-of-type(2) { animation-delay: .15s; }
+.flow-connector:nth-of-type(4) { animation-delay: .3s; }
+.flow-connector:nth-of-type(6) { animation-delay: .45s; }
+.flow-grid.is-animating .flow-connector { animation-play-state: running; }
+.flow-grid:not(.is-animating) .flow-connector { animation-play-state: paused; }
+.flow-end { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border: 2px solid #3B6FB6; background: #E6EEFA; }
+@keyframes flow-run { to { background-position-x: 12px; } }
 
 /* ---------- What I built: journey ---------- */
 .journey { margin: 0; padding: 0 0 0 80px; list-style: none; }
@@ -584,9 +613,13 @@ mark {
   .section-header { margin-bottom: 28px; padding-top: 22px; }
   .section-intro { font-size: 17px; }
   .subheading { margin-top: 44px; font-size: 22px; }
-  .flow-strip { gap: 8px; }
-  .flow-strip li:not(.flow-arrow) { padding: 8px 14px 8px 8px; font-size: 14px; }
-
+  .flow-diagram { padding: 16px; }
+  .flow-grid { grid-template-columns: 1fr; row-gap: 0; }
+  .flow-step { min-height: 0; flex-direction: row; align-items: center; gap: 14px; padding: 14px 16px; }
+  .flow-copy { margin-top: 0; }
+  .flow-connector { justify-self: center; width: 2px; height: 28px; margin: 0; background: repeating-linear-gradient(180deg, #1F4D3A 0 6px, transparent 6px 12px); background-size: 2px 12px; }
+  .flow-connector::after { right: auto; top: auto; bottom: -1px; left: 50%; transform: translateX(-50%); border-top: 8px solid #1F4D3A; border-right: 4px solid transparent; border-bottom: 0; border-left: 4px solid transparent; }
+  .flow-end { min-height: 96px; padding: 16px; }
   .journey { padding-left: 0; }
   .step { padding-bottom: 56px; }
   .step-dot { position: static; width: 36px; height: 36px; margin-bottom: 14px; box-shadow: none; font-size: 17px; }
@@ -636,4 +669,5 @@ mark {
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .flow-connector { animation: none !important; }
 }

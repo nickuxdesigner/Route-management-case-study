@@ -14,6 +14,15 @@
     revealItems.forEach((el) => io.observe(el));
   }
 
+  /* Animate only the Overview diagram's dashed connectors while it is visible. */
+  const flowGrid = document.querySelector(".flow-grid");
+  if (flowGrid && !reduceMotion && "IntersectionObserver" in window) {
+    const flowObserver = new IntersectionObserver(([entry]) => {
+      flowGrid.classList.toggle("is-animating", entry.isIntersecting);
+    }, { threshold: 0.15 });
+    flowObserver.observe(flowGrid);
+  }
+
   /* Top bar: highlight the section being read. The bar itself never moves. */
   const links = [...document.querySelectorAll(".topbar-nav a[data-nav]")];
   const sections = [...document.querySelectorAll("[data-group]")];

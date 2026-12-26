@@ -74,15 +74,21 @@
         <p class="lead-in">Route Management System is an internal tool that helps Deliverit's warehouse team <mark>plan, assign and track B2B deliveries</mark> in one place, <mark>replacing Excel sheets and phone calls</mark>.</p>
         <p>Deliverit is a B2B platform that delivers daily essentials to restaurants, cafés, hotels and stores. Its warehouse team used to <mark>plan routes in Excel</mark> and coordinate by phone. I designed the workflow that replaced it, from creating routes to <mark>tracking every delivery</mark>.</p>
       </div>
-      <ol class="flow-strip reveal" aria-label="The four stages of the workflow">
-        <li><span>1</span>Create</li>
-        <li class="flow-arrow" aria-hidden="true">→</li>
-        <li><span>2</span>Plan</li>
-        <li class="flow-arrow" aria-hidden="true">→</li>
-        <li><span>3</span>Assign</li>
-        <li class="flow-arrow" aria-hidden="true">→</li>
-        <li><span>4</span>Track</li>
-      </ol>
+      <div class="flow-diagram reveal" aria-label="From order to delivery in four steps">
+        <h3>From order to delivery in four steps</h3>
+        <p class="flow-subtitle">How a delivery moves through the Route Management System</p>
+        <div class="flow-grid">
+          <a class="flow-step" href="#step-create"><span class="flow-number">1</span><span class="flow-copy"><strong>Create route</strong><span>Pick orders and vehicles</span></span></a>
+          <span class="flow-connector" aria-hidden="true"></span>
+          <a class="flow-step" href="#step-plan"><span class="flow-number">2</span><span class="flow-copy"><strong>Plan routes</strong><span>Check and publish the plan</span></span></a>
+          <span class="flow-connector" aria-hidden="true"></span>
+          <a class="flow-step" href="#step-assign"><span class="flow-number">3</span><span class="flow-copy"><strong>Assign</strong><span>Pick a driver and vehicle</span></span></a>
+          <span class="flow-connector" aria-hidden="true"></span>
+          <a class="flow-step" href="#step-track"><span class="flow-number">4</span><span class="flow-copy"><strong>Track</strong><span>Follow it live</span></span></a>
+          <span class="flow-connector" aria-hidden="true"></span>
+          <div class="flow-end"><strong>Delivered</strong><span>No phone calls needed</span></div>
+        </div>
+      </div>
     </section>
 
     <!-- 02 WHAT I BUILT -->
@@ -94,28 +100,28 @@
       </header>
 
       <ol class="journey">
-        <li class="step reveal">
+      <li class="step reveal" id="step-create">
           <span class="step-dot" aria-hidden="true">1</span>
           <span class="step-label">Step 1 · Create Route</span>
           <h3>Start by choosing what to deliver, and with what.</h3>
           <p>The journey starts here. A route manager picks the orders to deliver and the vehicles to use. Orders are marked <mark>Quick or Standard</mark>, and vehicles carry tags like Heavy, Non-heavy and NEP, so suitability is clear <mark>before anything is created</mark>. A map shows each route taking shape, with numbered stops. They can build a route by hand from specific orders and vehicles, or select everything and let the system build multiple routes.</p>
           <figure class="shot"><div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="image-pending" data-image-slot="images/01-create-route.png" role="img" aria-label="Create Route screen"><span>Screen image pending</span></div></figure>
         </li>
-        <li class="step reveal">
+      <li class="step reveal" id="step-plan">
           <span class="step-dot" aria-hidden="true">2</span>
           <span class="step-label">Step 2 · Plan Routes</span>
           <h3>Check the routes the system built.</h3>
           <p>With routes created, the next job is to verify them. Routes from one session are <mark>grouped into a Job</mark>. The manager opens each route to see its orders and stops, reorders them if needed, and deals with <mark>Ignored Orders</mark>, which are orders that didn't fit a vehicle and can be dragged back in. When the plan looks right, they publish the Job.</p>
           <figure class="shot"><div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="image-pending" data-image-slot="images/02-plan-routes.png" role="img" aria-label="Plan Routes screen"><span>Screen image pending</span></div></figure>
         </li>
-        <li class="step reveal">
+      <li class="step reveal" id="step-assign">
           <span class="step-dot" aria-hidden="true">3</span>
           <span class="step-label">Step 3 · Assign</span>
           <h3>Decide who drives what.</h3>
           <p>Once the Job is published, each route needs someone to run it. Every route <mark>appears here as its own item</mark>, and the manager picks a delivery partner and a vehicle, with <mark>availability and vehicle details</mark> shown right there.</p>
           <figure class="shot"><div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="image-pending" data-image-slot="images/03-assign.png" role="img" aria-label="Assign screen"><span>Screen image pending</span></div></figure>
         </li>
-        <li class="step reveal">
+      <li class="step reveal" id="step-track">
           <span class="step-dot" aria-hidden="true">4</span>
           <span class="step-label">Step 4 · Track</span>
           <h3>Follow every route once it's out.</h3>
